@@ -20,24 +20,25 @@ return {
 
                 formatters_by_ft = {
                     -- rustfmt/leptosfmt configuration is per-project (see rustaceanvim.lua)
-                    css = { "prettier" },
+                    css = { "oxfmt" },
                     dockerfile = { "dockerfmt" },
                     fish = { "fish_indent" },
+                    html = { "oxfmt" },
                     javascript = { "oxfmt" },
-                    json = { "prettier" },
-                    jsonc = { "prettier" },
+                    json = { "oxfmt" },
+                    jsonc = { "oxfmt" },
                     lua = { "stylua" }, -- LSP uses EmmyLua, but it's not exactly clear how this is called (https://github.com/CppCXY/EmmyLuaCodeStyle).
-                    markdown = { "prettier" },
+                    markdown = { "oxfmt" },
                     nix = { "nixfmt" },
                     python = { "ruff_format" },
                     sql = { "sqruff" },
-                    svelte = { "prettier" },
+                    svelte = { "oxfmt" },
                     svg = { "prettier" },
                     tex = { "tex-fmt", lsp_fallback = "never" },
-                    toml = { "tombi" },
+                    toml = { "tombi" }, -- oxfmt remains an option for toml, but would require node_modules in every project
                     typescript = { "oxfmt" },
                     typst = { "prettypst", "typstyle", stop_after_first = true },
-                    yaml = { "yamlfmt" },
+                    yaml = { "oxfmt" },
                 },
 
                 -- setting format_on_save will automatically generate an autocommand like:
