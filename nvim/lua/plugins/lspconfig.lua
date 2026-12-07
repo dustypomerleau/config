@@ -69,6 +69,13 @@ return {
                 },
             })
 
+            vim.lsp.enable("goose")
+            vim.lsp.config("goose", {
+                cmd = { "goose", "lsp" },
+                filetypes = { "goose" },
+                root_markers = { ".git" },
+            })
+
             vim.lsp.enable("html")
             vim.lsp.config("html", { capabilities = capabilities })
 

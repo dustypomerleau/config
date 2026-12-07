@@ -101,11 +101,25 @@ return {
 
             require("nvim-treesitter").install(langs)
 
-            local remapped = { "jsonc", "plist", "tmTheme" }
+            local remapped = {
+                -- "goose",
+                "jsonc",
+                "plist",
+                "tmTheme",
+            }
 
             vim.treesitter.language.register("json", "jsonc")
             vim.treesitter.language.register("xml", "plist")
             vim.treesitter.language.register("xml", "tmTheme")
+
+            -- require("nvim-treesitter.parsers").get_parser_configs().goose = {
+            --     install_info = {
+            --         url = "https://github.com/aardappel/goose/tree/master/tree-sitter",
+            --         files = { "src/parser.c", "src/scanner.c" },
+            --     },
+            --     filetype = "goose",
+            -- }
+            -- Then run :TSInstall goose and copy queries/highlights.scm to ~/.config/nvim/queries/goose/highlights.scm.
 
             vim.api.nvim_create_autocmd("FileType", {
                 group = vim.api.nvim_create_augroup("dn_treesitter", { clear = true }),
