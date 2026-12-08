@@ -70,3 +70,5 @@ podman machine init --cpus 4 --disk-size 100 --memory 8192
 # manually add your terminal to System Settings > Privacy & Security > App Management
 
 # In Arq setup, import your excludes from ~/.config/arq/yyyymmdd-arq-mp-backup-exclusions.json 
+
+# Manually add Alfred workflows for currency, conversion, etc.
