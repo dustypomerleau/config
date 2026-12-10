@@ -34,7 +34,9 @@
     systemPackages = with pkgs; [
       # fishPlugins.colored-man-pages # don't duplicate this
       # neovim-nightly # use stable
+      # netlify-cli # outdated, use brew
       # ocrmypdf # build failure
+      # tmuxp # build failure
       _1password-cli # unfree
       antigravity-cli
       any-nix-shell # allows fish in nix-shell
@@ -94,7 +96,6 @@
       markdown-oxide
       mas
       neovim
-      # netlify-cli # outdated, use brew
       nil
       nix-init
       nix-update
@@ -133,7 +134,6 @@
       timer
       tinymist
       tmux
-      tmuxp
       tofu-ls
       tokei
       tombi
